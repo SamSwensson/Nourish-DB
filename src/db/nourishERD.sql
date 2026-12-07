@@ -13,7 +13,7 @@ CREATE TABLE "AnnualEnrollment" (
     "number_of_children" INT,
     "number_of_adults" INT,
     "number_of_seniors" INT,
-    "total_household_size" INT,
+    "household_size" INT,
     PRIMARY KEY ("enrollment_ID"),
     CONSTRAINT "FK_AnnualEnrollment_family_id"
         FOREIGN KEY ("family_id")
@@ -68,7 +68,8 @@ CREATE TABLE "Volunteer" (
 CREATE TABLE "VolunteerShift" (
     "shift_ID" INT,
     "volunteer_ID" INT,
-    "hours_worked" REAL,
+    "start_time" TIME,
+    "end_time" TIME,
     PRIMARY KEY ("shift_ID"),
     CONSTRAINT "FK_VolunteerShift_volunteer_ID"
         FOREIGN KEY ("volunteer_ID")
