@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<head>
+    <title>Admin Dashboard</title>
+</head>
+<body>
+
+    <h1>Admin Dashboard</h1>
+
+    <h2>Visit Records</h2>
+    <table border="1">
+      <thead>
+            <tr>
+                {% for column in visit_columns %}
+                    <th>{{ column }}</th>
+                {% endfor %}
+            </tr>
+        </thead>
+        {% for visit in visit_rows %}
+        <tr>
+            {% for value in visit %}
+                <td>{{ value }}</td>
+            {% endfor %}
+        </tr>
+        {% endfor %}
+    </table>
+
+    
+    <h2>Volunteer Shift Records</h2>
+        <table border="1">
+            <thead>
+                <tr>
+                    {% for column in volunteer_shift_columns %}
+                        <th>{{ column }}</th>
+                    {% endfor %}
+                </tr>
+            </thead>
+
+            <tbody>
+                {% for volunteer_shifts in volunteer_shift_rows %}
+                    <tr>
+                        {% for value in volunteer_shifts %}
+                            <td>{{ value }}</td>
+                        {% endfor %}
+                    </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+
+    <h2>Volunteers</h2>
+        <table border="1">
+            <thead>
+                <tr>
+                    {% for column in volunteer_columns %}
+                        <th>{{ column }}</th>
+                    {% endfor %}
+                </tr>
+            </thead>
+
+            <tbody>
+                {% for volunteer in volunteer_rows %}
+                    <tr>
+                        {% for value in volunteer %}
+                            <td>{{ value }}</td>
+                        {% endfor %}
+                    </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+
+    <h2>Annual Enrollment Records</h2>
+        <table border="1">
+            <thead>
+                <tr>
+                    {% for column in enrollment_columns %}
+                        <th>{{ column }}</th>
+                    {% endfor %}
+                </tr>
+            </thead>
+
+            <tbody>
+                {% for enrollment in enrollment_rows %}
+                    <tr>
+                        {% for value in enrollment %}
+                            <td>{{ value }}</td>
+                        {% endfor %}
+                    </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+
+</body>
+</html>

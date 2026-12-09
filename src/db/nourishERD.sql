@@ -68,8 +68,8 @@ CREATE TABLE "Volunteer" (
 CREATE TABLE "VolunteerShift" (
     "shift_ID" INT,
     "volunteer_ID" INT,
-    "start_time" TIME,
-    "end_time" TIME,
+    "hours_worked" INT,
+    "date" DATE, 
     PRIMARY KEY ("shift_ID"),
     CONSTRAINT "FK_VolunteerShift_volunteer_ID"
         FOREIGN KEY ("volunteer_ID")

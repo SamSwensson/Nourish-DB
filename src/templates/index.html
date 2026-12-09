@@ -5,8 +5,13 @@
     </head>
     <body>
         <h1>Super Advanced Nourish Website</h1>
+        <img src="{{ url_for('static', filename='images/banner.png') }}" length = "2000" width = "500">
+        <div>
         <button class="btn" type="button" onclick="window.location.href='{{ url_for('visit') }}';">Record a visit</button><br/>
          <button class="btn" type="button" onclick="window.location.href='{{ url_for('annualEnrollment') }}';">Complete annual enrollment</button><br/>
          <button class="btn" type="button" onclick="window.location.href='{{ url_for('volunteerLogin') }}';">Volunteer login</button><br/>
+         <button class="btn" type="button" onclick="window.location.href='{{ url_for('adminLogin') }}';">Admin login</button><br/>
+         <button class="btn" type="button" onclick="window.location.href='{{ url_for('registerAdmin') }}';">Admin register</button><br/>
+        </div>
         </body>
 </html>
